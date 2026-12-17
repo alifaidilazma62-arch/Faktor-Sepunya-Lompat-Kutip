@@ -1,0 +1,1 @@
+# Faktor-Sepunya-Lompat-Kutip
